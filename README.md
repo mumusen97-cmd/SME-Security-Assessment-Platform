@@ -1,6 +1,6 @@
 # OWASP-Aligned SME Security Assessment Platform (MVP)
 
-This repository contains a working MVP backend for your MIS5203 project.
+This repository contains a working MVP backend for MIS5203 project.
 
 ## Implemented Technical Work
 
@@ -56,3 +56,5 @@ pytest -q
 - `GET /scans/{scan_id}` -> get scan summary (`admin`, `analyst`, `auditor`)
 - `GET /reports/{scan_id}` -> get report (`admin`, `auditor`)
 - `GET /audit` -> read audit trail (`admin`)
+
+test
